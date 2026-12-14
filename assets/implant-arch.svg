@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" fill="none">
+<defs>
+ <radialGradient id="halo"><stop stop-color="#CDE8FF" stop-opacity=".85"/><stop offset=".72" stop-color="#EAF5FF" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gum" x1="150" y1="300" x2="730" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#F6C6CC"/><stop offset=".48" stop-color="#E99DAA"/><stop offset="1" stop-color="#C9798D"/></linearGradient>
+ <linearGradient id="gumSide" x1="230" y1="390" x2="650" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#D98698"/><stop offset="1" stop-color="#B95F79"/></linearGradient>
+ <linearGradient id="enamel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#F7FBFF"/><stop offset="1" stop-color="#BFD4E4"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#526E83"/><stop offset=".22" stop-color="#F6FCFF"/><stop offset=".5" stop-color="#8FA9BB"/><stop offset=".74" stop-color="#F5FBFF"/><stop offset="1" stop-color="#4C687D"/></linearGradient>
+ <filter id="shadow" x="80" y="60" width="760" height="580" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="soft" x="0" y="0" width="900" height="650" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="1.8"/></filter>
+</defs>
+<ellipse cx="450" cy="355" rx="390" ry="285" fill="url(#halo)"/>
+<ellipse cx="450" cy="535" rx="265" ry="34" fill="#527A9B" opacity=".12" filter="url(#shadow)"/>
+<!-- translucent lower jaw / gum base -->
+<path d="M150 294C195 177 319 122 450 124c137 0 258 56 300 170 28 76-7 174-89 224-54 33-126 48-211 49-90 1-171-18-226-56-78-53-106-139-74-217Z" fill="url(#gum)" stroke="#D88E9F" stroke-width="5"/>
+<path d="M160 310c42 75 154 118 290 119 139 1 248-43 290-120 13 76-26 143-91 185-52 34-123 50-205 51-88 0-162-18-215-55-61-43-88-105-69-180Z" fill="url(#gumSide)" opacity=".62"/>
+<path d="M190 293c62-84 155-124 260-123 111 1 206 41 263 126-28 65-128 103-263 104-133 1-232-37-260-107Z" fill="#F8D6DB" opacity=".82"/>
+<!-- tooth row, posterior to anterior -->
+<g stroke="#D2DFE8" stroke-width="3">
+ <path d="M202 260c-12-24 0-63 26-73 24-9 47 5 51 30l-5 60c-3 28-44 34-60 13Z" fill="url(#enamel)"/>
+ <path d="M263 207c-8-28 12-58 39-62 26-4 45 15 42 41l-4 65c-2 25-39 34-59 14Z" fill="url(#enamel)"/>
+ <path d="M332 172c-2-29 22-50 48-48 25 2 39 24 31 49l-17 65c-7 24-44 26-57 4Z" fill="url(#enamel)"/>
+ <path d="M409 154c5-27 32-42 56-32 23 10 30 35 16 57l-31 55c-12 21-48 14-53-10Z" fill="url(#enamel)"/>
+ <path d="M493 162c12-25 41-32 61-17 20 15 19 41 1 59l-42 46c-16 18-50 4-49-21Z" fill="url(#enamel)"/>
+ <path d="M566 194c18-21 48-21 64-1 16 20 8 45-14 59l-53 35c-21 14-49-8-40-32Z" fill="url(#enamel)"/>
+ <path d="M629 245c23-15 51-7 61 17 10 24-4 46-29 53l-62 17c-24 7-44-22-29-43Z" fill="url(#enamel)"/>
+</g>
+<!-- front teeth -->
+<g stroke="#D1DEE8" stroke-width="3">
+ <path d="M290 320c-2-34 19-59 49-58 29 1 44 27 36 56l-13 62c-6 28-48 29-61 4Z" fill="url(#enamel)"/>
+ <path d="M355 341c-1-36 21-61 51-59 29 2 43 29 33 58l-20 60c-9 27-51 25-61-1Z" fill="url(#enamel)"/>
+ <path d="M426 346c3-37 29-58 58-51 28 7 37 35 22 62l-30 55c-13 25-54 15-57-12Z" fill="url(#enamel)"/>
+ <path d="M500 333c13-33 42-46 68-32 25 14 27 43 7 65l-41 47c-18 21-55 5-51-22Z" fill="url(#enamel)"/>
+</g>
+<!-- implant site cutaway -->
+<path d="M565 303c29-21 65-16 82 9 15 23 5 49-21 62l-28 14-14 86-49 0 8-91c-24-22-10-61 22-80Z" fill="#EFA8B4" opacity=".7"/>
+<g transform="translate(566 214)">
+ <path d="M17 0h43l-4 28H21Z" fill="url(#enamel)" stroke="#B8CBD9" stroke-width="3"/>
+ <path d="M23 26h31l-4 31H27Z" fill="url(#metal)" stroke="#607D91" stroke-width="2"/>
+ <path d="M27 55h24l-7 22 6 13-7 14 5 13-8 15 3 13-10 17-9-16 4-14-7-14 5-14-7-14 8-14Z" fill="url(#metal)" stroke="#58768C" stroke-width="2"/>
+ <path d="M20 77h39M17 101h45M17 125h43M20 149h36" stroke="#52748D" stroke-width="3" opacity=".75"/>
+ <path d="M30 170h18l5 20H25Z" fill="#718EA4" opacity=".8"/>
+ <path d="M13 0c0-12 10-21 24-21s24 9 24 21" stroke="#fff" stroke-width="4" opacity=".9"/>
+</g>
+<!-- detached crown -->
+<path d="M584 172c-5-20 5-37 25-43 19-6 36 6 38 26l-3 31c-3 19-28 26-43 12Z" fill="url(#enamel)" stroke="#C3D4E1" stroke-width="3"/>
+<path d="M590 178c13 7 37 7 53-1" stroke="#fff" stroke-width="4" opacity=".8"/>
+<!-- small specular highlights -->
+<path d="M214 274c-7 18 1 34 14 41M287 216c-5 14-3 28 5 37M371 183c-5 14-3 27 4 36M646 268c-4 11-11 19-22 24" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+</svg>
